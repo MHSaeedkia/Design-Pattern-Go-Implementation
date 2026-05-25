@@ -13,18 +13,6 @@
  اینجا سعی می‌کنم با مثال‌های ساده از دنیای واقعی و دنیای کد ، اونو راحت وارد ذهنتون کنم.
 </p>
 
----
-
-منبع اصلی این ریپازیتوری [این](https://github.com/rommel-sunga/design-patterns-for-humans-python) ریپازیتوری هست که
-خودش نسخه پایتونیزه شده [این](https://github.com/kamranahmedse/design-patterns-for-humans) ریپازیتوریه.
-
-در ترجمه، تعاریف و مثال‌ها از منابع مختلف فارسی و انگلیسی استفاده شده تا بهترین نتیجه حاصل بشه :)
-
-
-</div>
-
----
-
 
 <div dir="rtl">
 
@@ -37,7 +25,6 @@
 
 | دسته‌بندی | دیزاین پترن‌ها |
 | --- | --- |
-| 🧱 **SOLID Principles** | [🧱 SOLID Principles](#-solid-principles) |
 | 🏗️ **Creational** | [🏠 Simple Factory](#-simple-factory)<br>[🏭 Factory Method](#-factory-method)<br>[🔨 Abstract Factory](#-abstract-factory)<br>[👷 Builder](#-builder)<br>[🐑 Prototype](#-prototype)<br>[💍 Singleton](#-singleton) |
 | 🧩 **Structural** | [🔌 Adapter](#-adapter)<br>[🌉 Bridge](#-bridge)<br>[🌿 Composite](#-composite)<br>[☕ Decorator](#-decorator)<br>[📦 Facade](#-facade)<br>[🍃 Flyweight](#-flyweight)<br>[🎱 Proxy](#-proxy) |
 | 🎭 **Behavioral** | [🔗 Chain of Responsibility](#-chain-of-responsibility)<br>[👮 Command](#-command)<br>[➿ Iterator](#-iterator)<br>[👽 Mediator](#-mediator)<br>[💾 Memento](#-memento)<br>[😎 Observer](#-observer)<br>[🏃 Visitor](#-visitor)<br>[💡 Strategy](#-strategy)<br>[💢 State](#-state)<br>[📒 Template Method](#-template-method) |
@@ -14826,44 +14813,3 @@ int main() {
 
 <br>
 
----
-
-<br>
-
-<div align="center">
-
-# 🤝 کمک کردن به این پروژه!
-
-</div>
-
-<div align="right">
-
-- این پروژه رو fork کنید و به زبون‌های برنامه نویسی دیگه توسعه بدید!
-- این ریپو رو برای دوستاتون بفرستید!
-- اشتباهاتی که وجود داره رو با issue و یا pull request فیکس کنید!
-- مثال‌ها رو بهبود ببخشید و با issue و یا pull request به اشتراک بسازید!
-- اگه تجربه عملی ای با هر الگو دارید اون رو به مثال ها اضافه کنید!
-- با ⭐ به پروژه از من و این ریپو حمایت کنید و باعث دیده شدنش بشید!
-
-</div>
-
-<div align="center">
-
-## مشارکت کنندگان
-
-</div>
-
-<div align="right">
-
-- امیر عزیز که زحمت مثال های TypeScript رو کشید.([amirmalekian](https://github.com/amirmalekian))
-- رضا عزیز که زحمت مثال های #C رو کشید.([RezaMansouri70](https://github.com/RezaMansouri70))
-- صالح عزیز که زحمت مثال های PHP رو کشید.([salehhashemi1992](https://github.com/salehhashemi1992))
-- عاطفه عزیز که زحمت مثال های Golang رو کشید.([atefeh-komeyli](https://github.com/atefeh-komeyli))
-- محمد عزیز که زحمت مثال های Java رو کشید.([Mohammad-Masoomi-Homayoun](https://github.com/Mohammad-Masoomi-Homayoun))
-- سما عزیز که زحمت مثال های JavaScript رو کشید.([samazzz](https://github.com/samazzz))
-- حمیدرضا عزیز که زحمت مثال های C++ رو کشید.([hamiikalhor](https://github.com/hamiikalhor))
-- مهسا، محمد، سجاد و محسن عزیز که زحمت بهبود کد هارو کشیدند.([MahsaMahdavian](https://github.com/MahsaMahdavian) / [MohammadMMoniri](https://github.com/MohammadMMoniri) / [ssmns](https://github.com/ssmns) / [Serajian](https://github.com/Serajian))
-
-</div>
-
-</div>
